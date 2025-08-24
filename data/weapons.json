@@ -1,0 +1,505 @@
+[
+    {
+        "name": "Ares",
+        "class": "Heavy",
+        "price": 1550,
+        "damage": {
+            "Head": {
+                "0-30m": 75,
+                "30-50m": 70
+            },
+            "Body": {
+                "0-30m": 30,
+                "30-50m": 28
+            },
+            "Legs": {
+                "0-30m": 25,
+                "30-50m": 23
+            }
+        },
+        "penetration": "High",
+        "ammo": 50,
+        "reserveAmmo": 100,
+        "mode": "Full-automatic",
+        "fireRate": 10,
+        "altFireRate": 13.13
+    },
+    {
+        "name": "Bucky",
+        "class": "Shotguns",
+        "price": 850,
+        "damage": {
+            "Head": {
+                "0-8m": 40,
+                "8-12m": 26,
+                "12-50m": 18
+            },
+            "Body": {
+                "0-8m": 20,
+                "8-12m": 13,
+                "12-50m": 9
+            },
+            "Legs": {
+                "0-8m": 17,
+                "8-12m": 11,
+                "12-50m": 7
+            }
+        },
+        "penetration": "Low",
+        "ammo": 5,
+        "reserveAmmo": 10,
+        "mode": "Semi-Automatic",
+        "fireRate": 1.1
+    },
+    {
+        "name": "Bulldog",
+        "class": "Rifles",
+        "price": 2050,
+        "damage": {
+            "Head": {
+                "0-50m": 115
+            },
+            "Body": {
+                "0-50m": 35
+            },
+            "Legs": {
+                "0-50m": 29
+            }
+        },
+        "penetration": "Medium",
+        "ammo": 24,
+        "reserveAmmo": 72,
+        "mode": "Full-Automatic / 3 Round Burst",
+        "fireRate": 9.5,
+        "altFireRate": 6.32
+    },
+    {
+        "name": "Classic",
+        "class": "Sidearm",
+        "price": 0,
+        "damage": {
+            "Head": {
+                "0-30m": 78,
+                "30-50m": 66
+            },
+            "Body": {
+                "0-30m": 26,
+                "30-50m": 22
+            },
+            "Legs": {
+                "0-30m": 22,
+                "30-50m": 18
+            }
+        },
+        "penetration": "Low",
+        "ammo": 12,
+        "reserveAmmo": 36,
+        "mode": "Semi-Automatic / 3 Round Burst",
+        "fireRate": 6.75,
+        "altFireRate": 2.22
+    },
+    {
+        "name": "Frenzy",
+        "class": "Sidearm",
+        "price": 450,
+        "damage": {
+            "Head": {
+                "0-20m": 78,
+                "20-50m": 63
+            },
+            "Body": {
+                "0-20m": 26,
+                "20-50m": 21
+            },
+            "Legs": {
+                "0-20m": 22,
+                "20-50m": 17
+            }
+        },
+        "penetration": "Low",
+        "ammo": 15,
+        "reserveAmmo": 45,
+        "mode": "Full-Automatic",
+        "fireRate": 10
+    },
+    {
+        "name": "Ghost",
+        "class": "Sidearm",
+        "price": 500,
+        "damage": {
+            "Head": {
+                "0-30m": 105,
+                "30-50m": 87
+            },
+            "Body": {
+                "0-30m": 30,
+                "30-50m": 25
+            },
+            "Legs": {
+                "0-30m": 25,
+                "30-50m": 21
+            }
+        },
+        "penetration": "Medium",
+        "ammo": 13,
+        "reserveAmmo": 39,
+        "mode": "Semi-Automatic",
+        "fireRate": 6.75
+    },
+    {
+        "name": "Golden Gun",
+        "class": "Miscellaneous",
+        "price": 0,
+        "damage": {
+            "Head": {
+                "0-50m": 800
+            },
+            "Body": {
+                "0-50m": 200
+            },
+            "Legs": {
+                "0-50m": 200
+            }
+        },
+        "penetration": "High",
+        "ammo": 1,
+        "reserveAmmo": 2,
+        "mode": "Semi-Automatic",
+        "fireRate": 9.75
+    },
+    {
+        "name": "Guardian",
+        "class": "Rifles",
+        "price": 2250,
+        "damage": {
+            "Head": {
+                "0-50m": 195
+            },
+            "Body": {
+                "0-50m": 65
+            },
+            "Legs": {
+                "0-50m": 49
+            }
+        },
+        "penetration": "High",
+        "ammo": 12,
+        "reserveAmmo": 36,
+        "mode": "Semi-Automatic",
+        "fireRate": 5.25
+    },
+    {
+        "name": "Heavy Shields",
+        "class": "Shields",
+        "price": 1000
+    },
+    {
+        "name": "Judge",
+        "class": "Shotguns",
+        "price": 1850,
+        "damage": {
+            "Head": {
+                "0-10m": 34,
+                "10-15m": 20,
+                "15-50m": 14
+            },
+            "Body": {
+                "0-10m": 17,
+                "10-15m": 10,
+                "15-50m": 7
+            },
+            "Legs": {
+                "0-10m": 14,
+                "10-15m": 8,
+                "15-50m": 6
+            }
+        },
+        "penetration": "Medium",
+        "ammo": 5,
+        "reserveAmmo": 15,
+        "mode": "Full-automatic",
+        "fireRate": 3.5
+    },
+    {
+        "name": "Light Shields",
+        "class": "Shields",
+        "price": 400
+    },
+    {
+        "name": "Marshal",
+        "class": "Sniper",
+        "price": 950,
+        "damage": {
+            "Head": {
+                "0-50m": 202
+            },
+            "Body": {
+                "0-50m": 101
+            },
+            "Legs": {
+                "0-50m": 85
+            }
+        },
+        "penetration": "Medium",
+        "ammo": 5,
+        "reserveAmmo": 15,
+        "mode": "Semi-Automatic",
+        "fireRate": 1.5,
+        "altFireRate": 1.2
+    },
+    {
+        "name": "Odin",
+        "class": "Heavy",
+        "price": 3200,
+        "damage": {
+            "Head": {
+                "0-30m": 95,
+                "30-50m": 77
+            },
+            "Body": {
+                "0-30m": 38,
+                "30-50m": 31
+            },
+            "Legs": {
+                "0-30m": 32,
+                "30-50m": 26
+            }
+        },
+        "penetration": "High",
+        "ammo": 100,
+        "reserveAmmo": 200,
+        "mode": "Full-automatic",
+        "fireRate": 12,
+        "altFireRate": 15.6
+    },
+    {
+        "name": "Operator",
+        "class": "Sniper",
+        "price": 4700,
+        "damage": {
+            "Head": {
+                "0-50m": 255
+            },
+            "Body": {
+                "0-50m": 150
+            },
+            "Legs": {
+                "0-50m": 120
+            }
+        },
+        "penetration": "High",
+        "ammo": 5,
+        "reserveAmmo": 10,
+        "mode": "Semi-automatic",
+        "fireRate": 0.6,
+        "altFireRate": 0.75
+    },
+    {
+        "name": "Outlaw",
+        "class": "Sniper",
+        "price": 2400,
+        "damage": {
+            "Head": {
+                "0-50m": 238
+            },
+            "Body": {
+                "0-50m": 140
+            },
+            "Legs": {
+                "0-50m": 110
+            }
+        },
+        "penetration": "High",
+        "ammo": 2,
+        "reserveAmmo": 10,
+        "mode": "Semi-automatic",
+        "fireRate": 2.75
+    },
+    {
+        "name": "Phantom",
+        "class": "Rifles",
+        "price": 2900,
+        "damage": {
+            "Head": {
+                "0-20m": 156,
+                "30m+": 140
+            },
+            "Body": {
+                "0-20m": 39,
+                "30m+": 35
+            },
+            "Legs": {
+                "0-20m": 33,
+                "30m+": 29
+            }
+        },
+        "penetration": "Medium",
+        "ammo": 30,
+        "reserveAmmo": 90,
+        "mode": "Full-Automatic",
+        "fireRate": 11,
+        "altFireRate": 9.9
+    },
+    {
+        "name": "Regen Shields",
+        "class": "Shields",
+        "price": 650
+    },
+    {
+        "name": "Sheriff",
+        "class": "Sidearm",
+        "price": 800,
+        "damage": {
+            "Head": {
+                "0-30m": 159,
+                "30-50m": 145
+            },
+            "Body": {
+                "0-30m": 55,
+                "30-50m": 50
+            },
+            "Legs": {
+                "0-30m": 46,
+                "30-50m": 42
+            }
+        },
+        "penetration": "High",
+        "ammo": 6,
+        "reserveAmmo": 24,
+        "mode": "Semi-Automatic",
+        "fireRate": 4
+    },
+    {
+        "name": "Shorty",
+        "class": "Sidearm",
+        "price": 300,
+        "damage": {
+            "Head": {
+                "0-7m": 24,
+                "7-15m": 16,
+                "15-50m": 6
+            },
+            "Body": {
+                "0-7m": 12,
+                "7-15m": 8,
+                "15-50m": 3
+            },
+            "Legs": {
+                "0-7m": 10,
+                "7-15m": 6,
+                "15-50m": 2
+            }
+        },
+        "penetration": "Low",
+        "ammo": 2,
+        "reserveAmmo": 6,
+        "mode": "Semi-Automatic",
+        "fireRate": 3.33
+    },
+    {
+        "name": "Snowball Launcher",
+        "class": "Miscellaneous",
+        "price": 0,
+        "damage": {
+            "Head": {
+                "0-50m": 150
+            },
+            "Body": {
+                "0-50m": 150
+            },
+            "Legs": {
+                "0-50m": 150
+            }
+        },
+        "penetration": "High",
+        "ammo": 1,
+        "mode": "Semi-Automatic"
+    },
+    {
+        "name": "Spectre",
+        "class": "SMGs",
+        "price": 1600,
+        "damage": {
+            "Head": {
+                "0-20m": 78,
+                "20-50m": 66
+            },
+            "Body": {
+                "0-20m": 26,
+                "20-50m": 22
+            },
+            "Legs": {
+                "0-20m": 22,
+                "20-50m": 18
+            }
+        },
+        "penetration": "Medium",
+        "ammo": 30,
+        "reserveAmmo": 90,
+        "mode": "Full-automatic",
+        "fireRate": 13.33,
+        "altFireRate": 12
+    },
+    {
+        "name": "Stinger",
+        "class": "SMGs",
+        "price": 1100,
+        "damage": {
+            "Head": {
+                "0-15m": 67,
+                "15-50m": 62
+            },
+            "Body": {
+                "0-15m": 27,
+                "15-50m": 23
+            },
+            "Legs": {
+                "0-15m": 22,
+                "15-50m": 21
+            }
+        },
+        "penetration": "Low",
+        "ammo": 20,
+        "reserveAmmo": 60,
+        "mode": "Full-automatic / 4 Round Burst",
+        "fireRate": 16,
+        "altFireRate": 8.471
+    },
+    {
+        "name": "Tactical Knife",
+        "class": "Melee",
+        "price": 0,
+        "damage": {
+            "Front": {
+                "primary": 50,
+                "secondary": 75
+            },
+            "Back": {
+                "primary": 100,
+                "secondary": 150
+            }
+        }
+    },
+    {
+        "name": "Vandal",
+        "class": "Rifles",
+        "price": 2900,
+        "damage": {
+            "Head": {
+                "0-50m": 160
+            },
+            "Body": {
+                "0-50m": 40
+            },
+            "Legs": {
+                "0-50m": 34
+            }
+        },
+        "penetration": "Medium",
+        "ammo": 25,
+        "reserveAmmo": 75,
+        "mode": "Full-Automatic",
+        "fireRate": 9.75,
+        "altFireRate": 8.32
+    }
+]
